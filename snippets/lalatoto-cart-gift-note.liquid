@@ -2,7 +2,7 @@
   Lalatoto: en stille henvisning til gavekortet i kurven, skrevet som en hjælp
   og ikke som mersalg. Ingen knap, intet billede, kun en tekstlinje.
 
-  - Tom kurv: «Leder du efter en gave? Se vores gavekort – modtageren vælger selv.»
+  - Tom kurv: «Leder du efter en gave? Se vores gavekort. Modtageren vælger selv.»
   - Kurv med varer: «Køber du til en anden? Giv et gavekort» under betalingsknappen.
     Vises ikke, hvis der allerede ligger et gavekort i kurven.
 
@@ -33,7 +33,7 @@
   {%- if mode == 'empty' -%}
     <p class="lalatoto-cart-gift lalatoto-cart-gift--empty">
       {{- 'lalatoto.cart.gift_empty_question' | t -}}<br>
-      <a href="{{ gift.url }}">{{ 'lalatoto.cart.gift_empty_link' | t }}</a> {{ 'lalatoto.cart.gift_empty_after' | t -}}
+      <a href="{{ gift.url }}">{{ 'lalatoto.cart.gift_empty_link' | t }}</a>. {{ 'lalatoto.cart.gift_empty_after' | t -}}
     </p>
   {%- else -%}
     <p class="lalatoto-cart-gift">

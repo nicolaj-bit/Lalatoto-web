@@ -16,7 +16,7 @@
           "type": "story",
           "settings": {
             "heading": "Et lys i mørket",
-            "text": "<p>Når du starter en søvnlog, tændes dit lys på kortet. Andre vågne mødre ser det, og du ser deres. Ikke navne, ikke adresser — bare lys.</p><p>Vil du skrive til en af dem, kan du det. Vil du bare vide, at de er der, er det også nok. De fleste nætter er det nok.</p>",
+            "text": "<p>Når du starter en søvnlog, tændes dit lys på kortet. Andre vågne mødre ser det, og du ser deres. Ikke navne, ikke adresser, bare lys.</p><p>Vil du skrive til en af dem, kan du det. Vil du bare vide, at de er der, er det også nok. De fleste nætter er det nok.</p>",
             "image": "shopify://shop_images/club-no-sleep-et-lys-i-moerket.png"
           }
         },
@@ -85,7 +85,7 @@
         "color_scheme": "scheme-1",
         "kicker": "Club No Sleep",
         "heading": "Til dig, der er vågen, når resten af verden sover.",
-        "lead": "<p>En dansk app til de timer, ingen taler om. Se hvem der er vågne lige nu, følg barnets søvn, og få svar klokken fire om natten — uden at vække nogen.</p>",
+        "lead": "<p>En dansk app til de timer, ingen taler om. Se, hvem der er vågne lige nu, følg barnets søvn, og få svar klokken fire om natten uden at vække nogen.</p>",
         "hero_image": "shopify://shop_images/club-no-sleep-soevnlog.png",
         "hero_image_2": "shopify://shop_images/club-no-sleep-forside.png",
         "app_store_url": "https://apps.apple.com/app/id6764388095",
@@ -94,12 +94,12 @@
         "site_url": "",
         "site_link_text": "Læs mere om Club No Sleep på clubnosleep.com",
         "intro_heading": "Der findes en helt særlig form for ensomhed i moderskabet.",
-        "intro_text": "<p>Den kommer snigende om natten, når baby igen er vågen og resten af verden er stille. Frygten for natten starter allerede i løbet af eftermiddagen. Far sover på sofaen, mor sover siddende, og ingen forstår helt, hvad du står i.</p><p>Club No Sleep er skabt til de timer. Ikke for at fikse noget — men for at du ikke skal sidde i dem alene.</p>",
+        "intro_text": "<p>Den kommer snigende om natten, når baby igen er vågen og resten af verden er stille. Frygten for natten starter allerede i løbet af eftermiddagen. Far sover på sofaen, mor sover siddende, og ingen forstår helt, hvad du står i.</p><p>Club No Sleep er skabt til de timer. Ikke for at fikse noget, men for at du ikke skal sidde i dem alene.</p>",
         "features_heading": "Det, du har brug for klokken fire",
         "closing_heading": "Kom med i klubben",
-        "closing_text": "<p>Vi har været der. Der hvor nætterne er svære, dagene er lange, og ingen helt forstår, hvad du står i.</p><p>Club No Sleep er skabt til dig, som savner et sted at blive spejlet og finde andre, der er vågne sammen med dig. Kom med — for din egen skyld, og for alle de mødre, der føler sig alene netop nu.</p><p>Sammen kan vi mindske ensomheden i moderskabet.</p>",
+        "closing_text": "<p>Vi har været der. Der, hvor nætterne er svære, dagene er lange, og ingen helt forstår, hvad du står i.</p><p>Club No Sleep er skabt til dig, som savner et sted at blive spejlet og finde andre, der er vågne sammen med dig. Kom med, for din egen skyld og for alle de mødre, der føler sig alene netop nu.</p><p>Sammen kan vi mindske ensomheden i moderskabet.</p>",
         "signature": "Kærligst og kram fra Sara & Nicolaj",
-        "terms": "Abonnementet fornyes automatisk, indtil du opsiger. Du kan opsige når som helst i App Store eller Google Play — også i prøveperioden."
+        "terms": "Abonnementet fornyes automatisk, indtil du opsiger. Du kan opsige når som helst i App Store eller Google Play, også i prøveperioden."
       }
     }
   },
